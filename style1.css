@@ -1,0 +1,61 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #89f7fe, #66a6ff);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+/* Main Container */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h1 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* Habit List */
+#habit-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: left;
+}
+
+#habit-list li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* Progress Bar */
+.progress-container {
+  width: 100%;
+  background: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 20px;
+  height: 25px;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  transition: width 0.4s ease;
+}
+
+/* Progress Text */
+#progress-text {
+  margin-top: 10px;
+  font-weight: bold;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌟 Daily Habit Tracker 🌟</h1>
+    <p>Select your habits as you complete them!</p>
+
+    <ul id="habit-list">
+      <li>
+        <input type="checkbox" onchange="updateProgress()"> Drink Water 💧
+      </li>
+      <li>
+        <input type="checkbox" onchange="updateProgress()"> Exercise 🏋️
+      </li>
+      <li>
+        <input type="checkbox" onchange="updateProgress()"> Read a Book 📚
+      </li>
+      <li>
+        <input type="checkbox" onchange="updateProgress()"> Meditate 🧘
+      </li>
+      <li>
+        <input type="checkbox" onchange="updateProgress()"> Sleep Early 😴
+      </li>
+    </ul>
+
+    <div class="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+    <p id="progress-text">0% Completed</p>
+  </div>
+
+  <script>
+    function updateProgress() {
+      const checkboxes = document.querySelectorAll("#habit-list input[type=checkbox]");
+      const checked = document.querySelectorAll("#habit-list input[type=checkbox]:checked");
+      let progress = Math.round((checked.length / checkboxes.length) * 100);
+
+      document.getElementById("progress-bar").style.width = progress + "%";
+      document.getElementById("progress-text").innerText = progress + "% Completed";
+    }
+  </script>
+</body>
+</html>
